@@ -1,4 +1,4 @@
-🌱 <h2 align="left">Technologies Used in the development of the project</h2>
+🌱 <h2 align="left">Technologies Used in the development of the project:</h2>
 
 ###
 
